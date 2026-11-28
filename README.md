@@ -22,8 +22,6 @@ Then open http://localhost:5173
 
 ## Before you publish: replace the placeholders
 
-- Email `hello@painting3.com`
-- Service area "Your city and nearby towns" and business hours
 - **Recent work**: sample projects. Replace with your own before/after photos.
 - **Reviews**: sample reviews. Replace with real ones from your customers.
 - Warranty length, "licensed & insured" and any claims that don't match your business
