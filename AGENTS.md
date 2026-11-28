@@ -16,4 +16,4 @@ Master Paint Service is a one-page marketing site for an interior and exterior h
 - `src/main.js` handles the mobile menu, footer year, and estimate form.
 - Preserve the estimate form's Netlify integration, including `name="estimate"`, `data-netlify="true"`, the `company` honeypot, and the hidden `form-name` input. Keep submission field names stable because they appear in the Netlify dashboard.
 - The estimate form requires a name and phone number and validates email when provided. The Vite development server simulates submission. The production build sends URL-encoded form data to `/` for Netlify Forms.
-- Keep sample projects and reviews clearly identified as placeholders. Before publishing, replace sample photos, reviews, contact details, service area, hours, and unsupported business claims. When updating the phone number, check the `tel:` links and the form error message in `src/main.js`.
+- Keep sample reviews clearly identified as placeholders. Before publishing, replace sample reviews and unsupported business claims. When updating the phone number, check the `tel:` links and the form error message in `src/main.js`.

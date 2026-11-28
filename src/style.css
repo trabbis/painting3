@@ -163,16 +163,10 @@ h1 { font-size: clamp(2.3rem, 1.4rem + 3.6vw, 4rem); font-weight: 800; font-stre
 .steps p { color: var(--muted); font-size: .94rem; }
 
 /* projects */
-.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
-.project { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
-.ba { display: grid; grid-template-columns: 1fr 1fr; aspect-ratio: 16 / 10; max-width: 100%; }
-.ba > div { background: var(--c); position: relative; display: flex; align-items: flex-end; padding: 10px; }
-.ba > div::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(0,0,0,.18)), repeating-linear-gradient(0deg, rgba(0,0,0,.035) 0 2px, transparent 2px 26px); }
-.ba-after { box-shadow: inset 3px 0 0 #fff; }
-.ba span { position: relative; z-index: 1; font: 600 .72rem/1 var(--body); text-transform: uppercase; letter-spacing: .1em; background: rgba(255,255,255,.92); color: #16202a; padding: 5px 8px; border-radius: 4px; }
-.project-body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; }
-.meta { color: var(--muted); font-size: .88rem; }
-.colours { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: .86rem; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.project { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.project img { display: block; width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: contain; }
+.project figcaption { padding: 14px 18px; font-weight: 600; }
 .cl { display: inline-flex; align-items: center; gap: 6px; margin-right: 10px; }
 
 /* why + price */
@@ -258,7 +252,7 @@ h1 { font-size: clamp(2.3rem, 1.4rem + 3.6vw, 4rem); font-weight: 800; font-stre
 @media (max-width: 1020px) {
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 30px; }
   .steps::before { display: none; }
-  .services, .projects, .reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services, .reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 880px) {
   .nav-toggle { display: block; }
