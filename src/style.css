@@ -217,7 +217,7 @@ h1 { font-size: clamp(2.3rem, 1.4rem + 3.6vw, 4rem); font-weight: 800; font-stre
 .contact-list { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 12px; }
 .contact-list li { display: grid; grid-template-columns: 70px 1fr; gap: 12px; font-variant-numeric: tabular-nums; }
 .contact-list span { opacity: .65; font-size: .86rem; padding-top: 2px; }
-.contact-list a { color: inherit; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); overflow-wrap: anywhere; }
+.contact-list a { color: inherit; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); }
 
 .form { background: var(--surface); color: var(--ink); border-radius: 14px; padding: clamp(20px, 3vw, 32px); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 50px -20px rgba(0,0,0,.5); }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }

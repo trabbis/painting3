@@ -30,4 +30,4 @@ The form relies on Netlify Forms, so these attributes in `index.html` must stay 
 
 ## Placeholder content
 
-Several items are placeholders the owner must replace before publishing: the sample "Recent work" projects, the sample reviews, and the warranty and licensing claims. Don't present sample reviews or projects as real.
+Several items are placeholders the owner must replace before publishing: the email `hello@painting3.com`, the service area, the hours, the sample "Recent work" projects, the sample reviews, and the warranty and licensing claims. Don't present sample reviews or projects as real.
