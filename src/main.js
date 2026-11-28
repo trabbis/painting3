@@ -72,7 +72,7 @@ form.addEventListener('submit', async (e) => {
     form.reset();
     showStatus('Thanks! We got your request and will call you within one business day.', 'ok');
   } catch {
-    showStatus("Sorry, that didn't send. Please call us at (555) 012-3456.", 'err');
+    showStatus("Sorry, that didn't send. Please call us at 289-633-6427.", 'err');
   } finally {
     button.disabled = false;
     button.textContent = 'Request my free estimate';
