@@ -1,4 +1,4 @@
-# Painting3 website
+# Master Paint Service website
 
 One-page website for a small interior & exterior house painting company.
 
@@ -7,7 +7,7 @@ One-page website for a small interior & exterior house painting company.
 This project needs Node 18 or newer. Node 18 is your default. If `node -v` shows v12, run `nvm use 18.16.0` in PowerShell as Administrator.
 
 ```powershell
-cd C:\dev\painting3
+# Run from the project folder
 npm run dev
 ```
 

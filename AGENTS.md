@@ -1,6 +1,6 @@
-# Painting3
+# Master Paint Service
 
-Painting3 is a one-page marketing site for an interior and exterior house painting company. It uses plain HTML, CSS, and JavaScript with Vite 5.
+Master Paint Service is a one-page marketing site for an interior and exterior house painting company. It uses plain HTML, CSS, and JavaScript with Vite 5.
 
 ## Development
 
