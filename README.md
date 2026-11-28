@@ -22,7 +22,6 @@ Then open http://localhost:5173
 
 ## Before you publish: replace the placeholders
 
-- Phone `(555) 012-3456`: search and replace everywhere (also `tel:+15550123456`)
 - Email `hello@painting3.com`
 - Service area "Your city and nearby towns" and business hours
 - **Recent work**: sample projects. Replace with your own before/after photos.
